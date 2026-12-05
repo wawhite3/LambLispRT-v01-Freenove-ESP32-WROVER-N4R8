@@ -1,0 +1,42 @@
+# Waveshare ESP32-S3-Touch-AMOLED-2.06 watch (32MB quad flash / 8MB embedded PSRAM), first bring-up
+# 2026-11-20: boot LambLisp to LL=> over native USB-Serial/JTAG.  Core runtime only -- the
+# S3-EYE's set without its camera files.  Own pin map: boards/pins/waveshare-esp32-watch.scm.
+core/setup.scm
+core/Compiler.scm
+core/Lobs.scm
+core/Behaviors.scm
+core/Terminal.scm
+file: boards/pins/waveshare-esp32-watch.scm -> Pins.scm
+core/Timers.scm
+core/ESP32.scm
+core/CommonIO.scm
+core/I2C.scm
+core/Wire.scm
+core/Buzzer.scm
+core/WiFi.scm
+core/WS2812.scm
+core/LightSensor.scm
+core/array.scm
+features/llip-serial.scm
+features/enip-client.scm
+tools/llip-server.scm
+rxrs/rxrs.scm
+rxrs/rxrs_cxr.scm
+rxrs/rxrs_exceptions.scm
+rxrs/rxrs_continuations.scm
+rxrs/rxrs_promises.scm
+rxrs/rxrs_quasiquote.scm
+rxrs/rxrs_syntax.scm
+rxrs/rxrs_library.scm
+rxrs/rxrs_srfi.scm
+file: tests/ll_tests/bench-runner.scm -> ll_tests/bench-runner.scm
+file: tests/ll_tests/benchmarks.scm -> ll_tests/benchmarks.scm
+file: tests/ll_tests/gc-pause-bench.scm -> ll_tests/gc-pause-bench.scm
+file: tests/ll_tests/ncg-fusion-probe.scm -> ll_tests/ncg-fusion-probe.scm
+runtime-defaults/Settings.scm
+optional: runtime-defaults/net-test-ca.pem -> net-test-ca.pem
+optional: runtime-defaults/net-test-mtls.scm -> net-test-mtls.scm
+optional: runtime-defaults/llip-test-privkey.scm -> llip-test-privkey.scm
+optional: runtime-defaults/llip-test-pubkey.scm -> llip-test-pubkey.scm
+optional: runtime-defaults/Settings-local.scm.bench -> Settings-local.scm
+runtime-defaults/Settings-Lamb.scm

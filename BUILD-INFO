@@ -1,0 +1,17 @@
+# LambLisp release provenance
+env:            Freenove-ESP32-WROVER
+git_commit:     668c95546685a64fd19b0e86fa845d9f007ccefe
+git_describe:   fs-esp32s3-n32r8-watch-00-20261204_184502-115-g668c9554
+git_branch:     HEAD
+git_origin:     https://github.com/wawhite3/Lamb-v01.git
+tree_state:     clean -- this binary is reproducible from the commit above
+pushed_to_origin: 0 commit(s) ahead of origin/master
+build_utc:      2026-12-05 20:36:08 UTC
+build_host:     fisher
+build_stamp:    W3_SYSTEM_VERSION "1.01.1796502327"
+feature_flags:  -DLL_BOARD_NAME='"Freenove-ESP32-WROVER"' -DLL_ESP_ARDUINO=1 -DLL_CAMERA=1 -DLL_COMMONIO=1 -DLL_I2C=1 -DLL_LCD1602=1 -DLL_MODBUS=1 -DLL_SONAR=1 -DLL_LITTLEFS=1 -DLL_WIFI=1 -DLL_WIRE=1 -DLL_WS2812=1 -DLL_PROFIBUS=1 -DLL_ESP32=1 -DLL_XTENSA=1 -DLL_F -DLL_ESP32_N4R4=1 
+toolchain:      gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+manual_source:  /home/sir/src/release/Lamb-v01/doc/LambLisp.pdf
+manual_built_utc: 2026-12-05 20:16:37 UTC
+demo_source:    /home/sir/src/Lamb-v01/.pio/build-sb1ad9644/wasm32_browser
+demo_built_utc: 2026-12-05 20:26:08 UTC
